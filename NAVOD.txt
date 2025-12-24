@@ -1,0 +1,71 @@
+# 📖 NÁVOD: Jak nahrát na GitHub Pages
+
+## Krok 1: Vytvoření repository
+
+1. Jděte na **github.com** a přihlaste se
+2. Klikněte na **"New repository"** (zelené tlačítko vpravo nahoře)
+3. Vyplňte:
+   - **Repository name:** `vanocni-prani` (nebo jakýkoliv název)
+   - **Description:** "Vánoční a novoroční přání 2025/2026" (volitelné)
+   - ✅ Zaškrtněte **"Public"** (musí být veřejné pro GitHub Pages)
+   - ❌ NEZAŠKRTÁVEJTE "Add a README file" (máte ho už připravený)
+4. Klikněte **"Create repository"**
+
+## Krok 2: Nahrání souborů
+
+### Možnost A: Přes webové rozhraní (jednodušší)
+
+1. V novém repository klikněte **"uploading an existing file"**
+2. **Přetáhněte** všechny 3 soubory z tohoto ZIP archivu:
+   - `index.html`
+   - `README.md`
+   - `.gitignore`
+3. Klikněte **"Commit changes"**
+
+### Možnost B: Přes Git (pokročilejší)
+
+```bash
+git init
+git add .
+git commit -m "Initial commit - Vánoční přání"
+git branch -M main
+git remote add origin https://github.com/VASE-JMENO/vanocni-prani.git
+git push -u origin main
+```
+
+## Krok 3: Zapnutí GitHub Pages
+
+1. V repository jděte do **"Settings"** (nahoře)
+2. V levém menu klikněte na **"Pages"**
+3. V sekci "Build and deployment":
+   - **Source:** Deploy from a branch
+   - **Branch:** Vyberte **"main"** → složka **"/ (root)"**
+4. Klikněte **"Save"**
+
+## Krok 4: Získání odkazu
+
+1. Po pár minutách se nahoře zobrazí:
+   ```
+   Your site is live at https://VASE-JMENO.github.io/vanocni-prani/
+   ```
+2. **Zkopírujte tento odkaz** a můžete ho sdílet!
+
+---
+
+## 🎉 Hotovo!
+
+Nyní můžete sdílet tento odkaz:
+- Přes email, Messenger, WhatsApp
+- Na Facebooku (bude mít pěkný náhled!)
+- Kamkoliv chcete!
+
+## 💡 Tip
+
+Pokud chcete později změnit přání:
+1. Upravte `index.html`
+2. Nahrajte novou verzi na GitHub
+3. Stránka se automaticky aktualizuje
+
+---
+
+**Potřebujete pomoc?** Kontaktujte mě nebo se podívejte na GitHub dokumentaci.
